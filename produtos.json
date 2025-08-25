@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nome": "Batom Matte",
+    "descricao": "Batom matte de longa duração, cor vermelha.",
+    "preco": "R$ 39,90",
+    "imagem": "<img src='img/batom.jpg' width='200px'>"
+  },
+  {
+    "id": 2,
+    "nome": "Base Líquida",
+    "descricao": "Base líquida cobertura média, tom bege claro.",
+    "preco": "R$ 59,90",
+    "imagem": "<img src='img/base.jpg' width='200px'>"
+  },
+  {
+    "id": 3,
+    "nome": "Sombra Paleta",
+    "descricao": "Paleta com 12 cores neutras e vibrantes.",
+    "preco": "R$ 89,90",
+    "imagem": "<img src='img/sombra.jpg' width='200px'>"
+  },
+  {
+    "id": 4,
+    "nome": "Máscara de Cílios",
+    "descricao": "Máscara de cílios à prova d’água.",
+    "preco": "R$ 49,90",
+    "imagem": "<img src='img/rimel.jpg' width='200px'>"
+  },
+  {
+    "id": 5,
+    "nome": "Blush Compacto",
+    "descricao": "Blush compacto tom pêssego.",
+    "preco": "R$ 34,90",
+    "imagem": "<img src='img/blush.jpg' width='200px'>"
+  }
+]

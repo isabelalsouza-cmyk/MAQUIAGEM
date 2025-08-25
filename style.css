@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    background-color: #2f2b28;
+    color: #d0ae97;
+}
+
+header {
+    background-color: #fff;
+    height: 50px;
+    padding-top: 25px;  
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+nav a {
+    color: #d0ae97;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(236, 233, 233);
+}
+
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #d0ae97;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b18a72;
+}
